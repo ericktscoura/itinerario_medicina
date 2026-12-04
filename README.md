@@ -15,6 +15,12 @@ Cada módulo tem um arquivo Markdown com o texto, as tabelas, as fórmulas e os 
 | Azul | [modulos/05-azul.md](modulos/05-azul.md) | Ciências dos Materiais Cerâmicos: ligação iônica, vidro e vitrocerâmica, cerâmicas tradicionais e avançadas, cimento, produção de vidro e cimento, silicose (medicina do trabalho), hidroxiapatita e flúor, biovidro, vidros para medicamentos, lentes, vidros hidrofóbicos, cerâmicas odontológicas | [link](https://online.flippingbook.com/view/343970848/) |
 | Violeta | [modulos/06-violeta.md](modulos/06-violeta.md) | Derivados de Petróleo & Saúde: formação, detecção e extração (mergulho e saúde), refino e destilação fracionada, tipos de petróleo, GLP, nafta, gasolinas (octanagem, envelhecimento, aditivada, premium, controle de qualidade, teor de álcool), gasolina de aviação e chumbo tetraetila, querosene, diesel, óleo combustível, lubrificantes, asfalto | [link](https://online.flippingbook.com/view/868536130/) |
 
+## 2ª série
+
+| Módulo | Arquivo | Tema da Química | Flipbook |
+|---|---|---|---|
+| Vermelho | [modulos/2a-serie/01-vermelho.md](modulos/2a-serie/01-vermelho.md) | Química aplicada nas ciências forenses: criminalística e perito criminal, vestígio, evidência, indício e laudo, ciências forenses, cromatografia e interações intermoleculares, impressões digitais (grafite, iodo, nitrato de prata), resíduos de disparo (rodizonato de sódio), sangue (luz forense, luminol, benzidina, Kastle-Meyer) | [link](https://online.flippingbook.com/view/917498333/) |
+
 ## Convenções da transcrição
 
 - Texto, tabelas, fórmulas e enunciados transcritos na íntegra; índices e expoentes em Unicode (H₂O, g · mL⁻¹) e, em expressões maiores, LaTeX (`$$ ... $$`).
