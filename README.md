@@ -9,7 +9,7 @@ Cada módulo tem um arquivo Markdown com o texto, as tabelas, as fórmulas e os 
 | Módulo | Arquivo | Tema da Química | Flipbook |
 |---|---|---|---|
 | Vermelho | [modulos/01-vermelho.md](modulos/01-vermelho.md) | Investigação na Química: investigação científica, leitura de artigos, misturas e substâncias, densidade, temperatura de fusão e de ebulição | [link](https://online.flippingbook.com/view/917261620/) |
-| Laranja | *(em andamento)* | | [link](https://online.flippingbook.com/view/226162478/) |
+| Laranja | [modulos/02-laranja.md](modulos/02-laranja.md) | Separação de misturas e compostos emergentes na água tratada: componentes do sangue (centrifugação, aférese), extração com solvente, recristalização, sifonação, separação magnética do lixo, tratamento de água, destilação e LifeStraw | [link](https://online.flippingbook.com/view/226162478/) |
 | Amarelo | *(em andamento)* | | [link](https://online.flippingbook.com/view/521152694/) |
 | Verde | *(em andamento)* | | [link](https://online.flippingbook.com/view/158412184/) |
 | Azul | *(em andamento)* | | [link](https://online.flippingbook.com/view/343970848/) |
