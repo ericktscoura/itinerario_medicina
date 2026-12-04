@@ -20,6 +20,7 @@ Cada módulo tem um arquivo Markdown com o texto, as tabelas, as fórmulas e os 
 | Módulo | Arquivo | Tema da Química | Flipbook |
 |---|---|---|---|
 | Vermelho | [modulos/2a-serie/01-vermelho.md](modulos/2a-serie/01-vermelho.md) | Química aplicada nas ciências forenses: criminalística e perito criminal, vestígio, evidência, indício e laudo, ciências forenses, cromatografia e interações intermoleculares, impressões digitais (grafite, iodo, nitrato de prata), resíduos de disparo (rodizonato de sódio), sangue (luz forense, luminol, benzidina, Kastle-Meyer) | [link](https://online.flippingbook.com/view/917498333/) |
+| Verde | [modulos/2a-serie/04-verde.md](modulos/2a-serie/04-verde.md) | Substâncias químicas no cotidiano (produtos de limpeza): interações intermoleculares, saponificação e produção do sabão, riscos da soda cáustica, tensão superficial, espuma e micelas, sabão de cinzas (Na × K), sabonetes, sabão em pó e branqueadores ópticos, detergentes (sulfonação, enzimas), água sanitária, desinfetantes, amoníaco e sais quaternários de amônio, misturas perigosas (cloraminas, clorofórmio) | [link](https://online.flippingbook.com/view/339033416/) |
 
 ## Convenções da transcrição
 
