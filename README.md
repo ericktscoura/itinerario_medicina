@@ -12,7 +12,7 @@ Cada módulo tem um arquivo Markdown com o texto, as tabelas, as fórmulas e os 
 | Laranja | [modulos/02-laranja.md](modulos/02-laranja.md) | Separação de misturas e compostos emergentes na água tratada: componentes do sangue (centrifugação, aférese), extração com solvente, recristalização, sifonação, separação magnética do lixo, tratamento de água, destilação e LifeStraw | [link](https://online.flippingbook.com/view/226162478/) |
 | Amarelo | [modulos/03-amarelo.md](modulos/03-amarelo.md) | Como a química explica os exames de imagens: modelos atômicos (Rutherford, Bohr), raio X, distribuição eletrônica (diagrama de Pauling), tomografia, ressonância magnética nuclear, luminescência e teste de chama | [link](https://online.flippingbook.com/view/521152694/) |
 | Verde | [modulos/04-verde.md](modulos/04-verde.md) | Ciências dos Materiais: polímeros naturais e sintéticos, biomateriais, produção do PET, conformação, envelhecimento, microplásticos, biodegradáveis | [link](https://online.flippingbook.com/view/158412184/) |
-| Azul | *(em andamento)* | | [link](https://online.flippingbook.com/view/343970848/) |
+| Azul | [modulos/05-azul.md](modulos/05-azul.md) | Ciências dos Materiais Cerâmicos: ligação iônica, vidro e vitrocerâmica, cerâmicas tradicionais e avançadas, cimento, produção de vidro e cimento, silicose (medicina do trabalho), hidroxiapatita e flúor, biovidro, vidros para medicamentos, lentes, vidros hidrofóbicos, cerâmicas odontológicas | [link](https://online.flippingbook.com/view/343970848/) |
 | Violeta | *(em andamento)* | | [link](https://online.flippingbook.com/view/868536130/) |
 
 ## Convenções da transcrição
