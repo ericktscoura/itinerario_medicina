@@ -20,6 +20,7 @@ Cada módulo tem um arquivo Markdown com o texto, as tabelas, as fórmulas e os 
 | Módulo | Arquivo | Tema da Química | Flipbook |
 |---|---|---|---|
 | Vermelho | [modulos/2a-serie/01-vermelho.md](modulos/2a-serie/01-vermelho.md) | Química aplicada nas ciências forenses: criminalística e perito criminal, vestígio, evidência, indício e laudo, ciências forenses, cromatografia e interações intermoleculares, impressões digitais (grafite, iodo, nitrato de prata), resíduos de disparo (rodizonato de sódio), sangue (luz forense, luminol, benzidina, Kastle-Meyer) | [link](https://online.flippingbook.com/view/917498333/) |
+| Azul | [modulos/2a-serie/05-azul.md](modulos/2a-serie/05-azul.md) | Investigação termocinética: fatores da velocidade e inibidores, difusão de gases e riscos com gás natural, GNV e GLP, pressão de vapor e ponto de fulgor, combate a incêndio e classes de extintores, polímeros e aditivos antichama, tintas, explosivos (TNT, nitroglicerina, pólvora, nitrato de amônio em Beirute), ΔH por energia de ligação, queimaduras na pele | [link](https://online.flippingbook.com/view/344340875/) |
 
 ## Convenções da transcrição
 
