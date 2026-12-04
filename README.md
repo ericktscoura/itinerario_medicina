@@ -20,6 +20,7 @@ Cada módulo tem um arquivo Markdown com o texto, as tabelas, as fórmulas e os 
 | Módulo | Arquivo | Tema da Química | Flipbook |
 |---|---|---|---|
 | Vermelho | [modulos/2a-serie/01-vermelho.md](modulos/2a-serie/01-vermelho.md) | Química aplicada nas ciências forenses: criminalística e perito criminal, vestígio, evidência, indício e laudo, ciências forenses, cromatografia e interações intermoleculares, impressões digitais (grafite, iodo, nitrato de prata), resíduos de disparo (rodizonato de sódio), sangue (luz forense, luminol, benzidina, Kastle-Meyer) | [link](https://online.flippingbook.com/view/917498333/) |
+| Amarelo | [modulos/2a-serie/03-amarelo.md](modulos/2a-serie/03-amarelo.md) | Química analítica: concentração e contaminantes que impactam a saúde: concentrações (%m/m, %v/v, %m/v, g/L, mol/L), ppm, ppb e ppt, contaminação física, química e biológica dos alimentos, limites máximos (aflatoxinas, chumbo, cádmio, mercúrio, estanho), corantes naturais e artificiais (carmim, eritrosina, amaranto, crisoidina), cadeia produtiva dos alimentos, estudo de caso da dioxina no leite, cádmio, chumbo (caso Subaé) e cobalto | [link](https://online.flippingbook.com/view/522148714/) |
 
 ## Convenções da transcrição
 
