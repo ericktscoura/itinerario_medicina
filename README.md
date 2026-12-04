@@ -20,6 +20,7 @@ Cada módulo tem um arquivo Markdown com o texto, as tabelas, as fórmulas e os 
 | Módulo | Arquivo | Tema da Química | Flipbook |
 |---|---|---|---|
 | Vermelho | [modulos/2a-serie/01-vermelho.md](modulos/2a-serie/01-vermelho.md) | Química aplicada nas ciências forenses: criminalística e perito criminal, vestígio, evidência, indício e laudo, ciências forenses, cromatografia e interações intermoleculares, impressões digitais (grafite, iodo, nitrato de prata), resíduos de disparo (rodizonato de sódio), sangue (luz forense, luminol, benzidina, Kastle-Meyer) | [link](https://online.flippingbook.com/view/917498333/) |
+| Violeta | [modulos/2a-serie/06-violeta.md](modulos/2a-serie/06-violeta.md) | Isomeria aplicada aos medicamentos e Química Verde: produção de medicamentos e síntese orgânica (ibuprofeno), tempo da pesquisa e testes, fenolftaleína como laxante e teste de Kastle-Meyer, isomeria plana (função, cadeia, posição, metameria, tautomeria) e espacial (cis-trans, óptica, R e S, mistura racêmica), talidomida, produção industrial, excipientes, controle de qualidade e titulação, 12 princípios da Química Verde, hidrazina, hidrogênio verde | [link](https://online.flippingbook.com/view/869049688/) |
 
 ## Convenções da transcrição
 
